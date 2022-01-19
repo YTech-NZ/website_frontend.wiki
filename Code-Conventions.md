@@ -21,3 +21,6 @@ Create pull requests to main when the ticket is complete. Fill in the necessary 
 **DO NOT** merge from feature branches to `production` **EVER**.
 
 `main` will be PR-d over to `production` before client meetings with the appropriate reviewers notified.
+
+# Issues
+Create issue tickets as they arise in GitHub and label accordingly. The labels used will be `styling`, `api`, `core` and `component`. These are fairly self-explanatory. Styling relates to Sass work, api relates to linking between services, components refers to react component specific, and core is anything much larger
