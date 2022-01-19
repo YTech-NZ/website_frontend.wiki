@@ -8,7 +8,7 @@ The following are the types we will be using:
 - `build` for deployment to production
 - `refactor` cleaning up codebase without changing functionality
 
-In general, do not commit buggy code.
+In general, commit frequently and do not commit buggy code.
 
 # Branching
 There are two key branches. They are `main` and `production`. `main` serves as our core development branch where production is previewed and `production` as the branch to which production reflects.
