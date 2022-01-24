@@ -1,1 +1,1 @@
-Welcome to the website_frontend wiki!
+Refer to the read.me on how to run the website.
